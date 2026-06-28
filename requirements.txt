@@ -1,0 +1,17 @@
+albumentations>=1.4.0
+einops
+ftfy
+joblib
+moviepy==1.0.3
+numpy
+opencv-python
+pandas
+Pillow
+PyYAML
+regex
+scikit-learn
+timm
+torch
+torchvision
+tqdm
+transformers
